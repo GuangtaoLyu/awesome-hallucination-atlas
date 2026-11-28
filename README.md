@@ -72,7 +72,7 @@ If you find this repository helpful for your research, we would appreciate citat
 <a id="sec-overview"></a>
 ## 📊 Data Overview
 - **Total papers**：`2192` (deduplicated)
-- **With paper link**：`2189` · **With abstract**：`1625` · **With code**：`1208` · **Published at venue**：`1011`
+- **With paper link**：`2189` · **With abstract**：`1625` · **With code**：`1214` · **Published at venue**：`1011`
 - For papers published at a venue: time and link prioritize the official conference/journal info (DBLP), otherwise arXiv info is used.
 - **Year range**：2018 – 2027
 
