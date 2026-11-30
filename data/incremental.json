@@ -6358,5 +6358,35 @@
     "Ting Lei, Yu Chen, Yang Liu",
     "https://arxiv.org/abs/2611.33706",
     2026
+  ],
+  [
+    "Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders",
+    "Zhongyuan Liang, Thomas Hartvigsen, Irene Y. Chen, Ahmed Alaa",
+    "https://arxiv.org/abs/2611.36866",
+    2026
+  ],
+  [
+    "LoRU: Uncertainty Is Relative in LLM Hallucination Detection",
+    "Yuji Zhang, Rong Xu, Christie Djidjev, Jiawei Xu, Jinrui Fang, ChengXiang Zhai, Ying Ding",
+    "https://arxiv.org/abs/2611.36630",
+    2026
+  ],
+  [
+    "LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark",
+    "Yitong Qiao, Licheng Pan, Yu Mi, Bingyang Wang, Chih-Ting Liao, Chaoyue Yang, Anda Cheng, Yufei Lu, Fei Sun, Zhixuan Chu, Kui Ren",
+    "https://arxiv.org/abs/2611.35892",
+    2026
+  ],
+  [
+    "Creativity and Hallucinations Share Mechanisms in LLMs",
+    "Neta Glazer, Hadas Orgad, Lenny Aharon, Ethan Fetaya",
+    "https://arxiv.org/abs/2611.35273",
+    2026
+  ],
+  [
+    "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration",
+    "Tiancheng Hu, Caiqi Zhang, Dirk Hovy, Nigel Collier",
+    "https://arxiv.org/abs/2611.35167",
+    2026
   ]
 ]
