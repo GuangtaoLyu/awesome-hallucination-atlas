@@ -12,7 +12,7 @@
   <img src='https://img.shields.io/badge/Papers-2197-blue' />
   <img src='https://img.shields.io/badge/Abstract--based-1630-9cf' />
   <img src='https://img.shields.io/badge/PRs-Welcome-brightgreen' />
-  <img src='https://img.shields.io/static/v1?label=Last%20Update&message=2026-11&color=orange' />
+  <img src='https://img.shields.io/static/v1?label=Last%20Update&message=2026-12&color=orange' />
 </p>
 
 <p align='center'>
