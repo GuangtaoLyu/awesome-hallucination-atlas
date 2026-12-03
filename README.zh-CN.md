@@ -6,11 +6,11 @@
 >
 > 涵盖幻觉的**检测、评测与缓解**方法，支持按模型类型、方法类型、年份多维交叉筛选，并以标签补充模态与场景。
 >
-> 分类标注基于 **arXiv 论文摘要全文**自动分析（覆盖 1630/2197 篇），非仅标题关键词。
+> 分类标注基于 **arXiv 论文摘要全文**自动分析（覆盖 1643/2210 篇），非仅标题关键词。
 
 <p align='center'>
-  <img src='https://img.shields.io/badge/Papers-2197-blue' />
-  <img src='https://img.shields.io/badge/Abstract--based-1630-9cf' />
+  <img src='https://img.shields.io/badge/Papers-2210-blue' />
+  <img src='https://img.shields.io/badge/Abstract--based-1643-9cf' />
   <img src='https://img.shields.io/badge/PRs-Welcome-brightgreen' />
   <img src='https://img.shields.io/static/v1?label=Last%20Update&message=2026-12&color=orange' />
 </p>
@@ -71,8 +71,8 @@
 
 <a id="sec-overview"></a>
 ## 📊 数据概览
-- **论文总数**：`2197` （已去重）
-- **含论文链接**：`2194` · **含全文摘要**：`1630` · **含代码链接**：`1214` · **顶会正式发表**：`1011`
+- **论文总数**：`2210` （已去重）
+- **含论文链接**：`2207` · **含全文摘要**：`1643` · **含代码链接**：`1214` · **顶会正式发表**：`1011`
 - 顶会正式发表的论文：**时间与链接优先采用会议官方信息**（DBLP 记录），其余采用 arXiv 信息
 - **覆盖年份**：2018 – 2027
 
@@ -81,9 +81,9 @@
 | 年份 | 数量 | 占比 |
 |------|------|------|
 | 2027 | 6 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
-| 2026 | 997 | `█████████░░░░░░░░░░░` 45.4%
-| 2025 | 769 | `███████░░░░░░░░░░░░░` 35.0%
-| 2024 | 375 | `███░░░░░░░░░░░░░░░░░` 17.1%
+| 2026 | 1010 | `█████████░░░░░░░░░░░` 45.7%
+| 2025 | 769 | `███████░░░░░░░░░░░░░` 34.8%
+| 2024 | 375 | `███░░░░░░░░░░░░░░░░░` 17.0%
 | 2023 | 31 | `░░░░░░░░░░░░░░░░░░░░` 1.4%
 | 2022 | 7 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
 | 2021 | 5 | `░░░░░░░░░░░░░░░░░░░░` 0.2%
@@ -96,17 +96,17 @@
 
 | 模型类型 | 说明 | 数量 |
 |----------|------|------|
-| **VLM** | 视觉语言模型（LVLM，含自称 MLLM 但仅处理图像/视频+文本的工作） | 842 |
-| **MLLM(Omni)** | 全模态模型（Omni：音频 / 语音 / any-to-any） | 67 |
-| **LLM** | 纯语言大模型 | 1288 |
+| **VLM** | 视觉语言模型（LVLM，含自称 MLLM 但仅处理图像/视频+文本的工作） | 849 |
+| **MLLM(Omni)** | 全模态模型（Omni：音频 / 语音 / any-to-any） | 68 |
+| **LLM** | 纯语言大模型 | 1293 |
 
 
 ### 按方法类型分布
 
 | 方法类型 | 说明 | 数量 |
 |----------|------|------|
-| **Training-free** | 免训练（解码干预 / 注意力校准 / 表征引导等） | 1906 |
-| **Training-based** | 基于训练（偏好优化 / 微调 / 强化学习等） | 291 |
+| **Training-free** | 免训练（解码干预 / 注意力校准 / 表征引导等） | 1916 |
+| **Training-based** | 基于训练（偏好优化 / 微调 / 强化学习等） | 294 |
 
 
 <details>
@@ -118,10 +118,10 @@
 
 | 会议 / 期刊 | 数量 | 占比 |
 |-------------|------|------|
-| ACL | 153 | `█░░░░░░░░░░░░░░░░░░░` 7.0%
+| ACL | 153 | `█░░░░░░░░░░░░░░░░░░░` 6.9%
 | EMNLP | 114 | `█░░░░░░░░░░░░░░░░░░░` 5.2%
-| AAAI | 65 | `█░░░░░░░░░░░░░░░░░░░` 3.0%
-| CVPR | 65 | `█░░░░░░░░░░░░░░░░░░░` 3.0%
+| AAAI | 65 | `█░░░░░░░░░░░░░░░░░░░` 2.9%
+| CVPR | 65 | `█░░░░░░░░░░░░░░░░░░░` 2.9%
 | NeurIPS | 45 | `░░░░░░░░░░░░░░░░░░░░` 2.0%
 | ICLR | 41 | `░░░░░░░░░░░░░░░░░░░░` 1.9%
 | NAACL | 38 | `░░░░░░░░░░░░░░░░░░░░` 1.7%
@@ -174,8 +174,8 @@
 | Tiny Papers @ ICLR | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | USENIX Security Symposium | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | TNNLS | 1 | `░░░░░░░░░░░░░░░░░░░░` 0.0%
-| 其他 | 233 | `██░░░░░░░░░░░░░░░░░░` 10.6%
-| arXiv（预印本） | 1156 | `███████████░░░░░░░░░` 52.6%
+| 其他 | 233 | `██░░░░░░░░░░░░░░░░░░` 10.5%
+| arXiv（预印本） | 1169 | `███████████░░░░░░░░░` 52.9%
 | 未标注 | 12 | `░░░░░░░░░░░░░░░░░░░░` 0.5%
 
 <details>
@@ -353,11 +353,11 @@
 
 | CCF 评级 | 数量 | 占比 |
 |----------|------|------|
-| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 21.1%
-| CCF-B | 243 | `██░░░░░░░░░░░░░░░░░░` 11.1%
+| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 21.0%
+| CCF-B | 243 | `██░░░░░░░░░░░░░░░░░░` 11.0%
 | CCF-C | 36 | `░░░░░░░░░░░░░░░░░░░░` 1.6%
-| 未收录 | 1455 | `█████████████░░░░░░░` 66.2%
-> 📋 另有 `130` 篇 **评测 / Benchmark** 论文、📚 `35` 篇 **综述 Survey** 论文，作为独立标记单独列出（见下方对应小节），不占用方法分类。
+| 未收录 | 1468 | `█████████████░░░░░░░` 66.4%
+> 📋 另有 `131` 篇 **评测 / Benchmark** 论文、📚 `35` 篇 **综述 Survey** 论文，作为独立标记单独列出（见下方对应小节），不占用方法分类。
 
 ---
 
@@ -383,20 +383,21 @@
 
 幻觉研究正在快速演进。以下方向在 2025–2026 尤为火热，本图谱均有真实论文覆盖（数量为按真实标签自动统计）：
 
-- **智能体（Agentic AI / Multi-Agent）** — 共 141 篇带 `Agent` 标签。
-- **检索增强生成（RAG / 忠实性）** — 共 180 篇带 `RAG` 标签。
-- **推理模型** — 共 418 篇带 `Reasoning` 标签。
+- **智能体（Agentic AI / Multi-Agent）** — 共 142 篇带 `Agent` 标签。
+- **检索增强生成（RAG / 忠实性）** — 共 182 篇带 `RAG` 标签。
+- **推理模型** — 共 419 篇带 `Reasoning` 标签。
 - **具身 / 世界模型** — 共 22 篇带 `Embodied` 标签。
 
 ---
 
 <a id="sec-benchmark"></a>
 ## 📋 评测与 Benchmark
-> 独立收录 `130` 篇评测 / Benchmark / 数据集论文（同时保留在下方主列表中，标有 📋）。
+> 独立收录 `131` 篇评测 / Benchmark / 数据集论文（同时保留在下方主列表中，标有 📋）。
 
 <details open>
-<summary>📋 评测与 Benchmark 列表 (130 papers — click to collapse / expand)</summary>
+<summary>📋 评测与 Benchmark 列表 (131 papers — click to collapse / expand)</summary>
 
+- **📋 [HalluWord: A Benchmark for Word-Level Detection of Self-Generated Hallucinations in Vision-Language Models](https://arxiv.org/abs/2611.40884)** · arXiv · VLM · Training-free
 - **📋 [LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark](https://arxiv.org/abs/2611.35892)** · arXiv · VLM · Training-free
 - **📋 [One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination](https://arxiv.org/abs/2611.26336)** · arXiv · LLM · Training-free
 - **📋 [InfiHall-Bench: A Benchmark for Hallucination Evaluation in Autoregressive Text-to-Image Generation](https://arxiv.org/abs/2611.18053)** · arXiv · VLM · Training-based · 💻[code](https://github.com/suncosmoss/app-ads.txt)
@@ -582,7 +583,7 @@
 | 年份 | 篇数 | 分册 |
 |---|---|---|
 | 2027 | 6 | [2027.md](papers/2027.md) |
-| 2026 | 997 | [2026.md](papers/2026.md) |
+| 2026 | 1010 | [2026.md](papers/2026.md) |
 | 2025 | 769 | [2025.md](papers/2025.md) |
 | 2024 | 375 | [2024.md](papers/2024.md) |
 | 2023 | 31 | [2023.md](papers/2023.md) |

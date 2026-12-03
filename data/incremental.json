@@ -6388,5 +6388,83 @@
     "Tiancheng Hu, Caiqi Zhang, Dirk Hovy, Nigel Collier",
     "https://arxiv.org/abs/2611.35167",
     2026
+  ],
+  [
+    "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
+    "Haozhe Zhang, Yibo Luo, Mingda Chen",
+    "https://arxiv.org/abs/2612.03202",
+    2026
+  ],
+  [
+    "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
+    "Vy Nguyen, Ziqi Xu, Jeffrey Chan, Estrid He, Feng Xia, Renqiang Luo, Erik Cambria, Xiuzhen Zhang",
+    "https://arxiv.org/abs/2612.03002",
+    2026
+  ],
+  [
+    "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
+    "Charlie Galvin, Katie Kitchen, Chiara Picardi",
+    "https://arxiv.org/abs/2612.02795",
+    2026
+  ],
+  [
+    "Minimum-Sufficient Decoding for Hallucination Mitigation in Audio-Visual LLMs",
+    "Fuyao Zhang, Wei Yang Bryan Lim",
+    "https://arxiv.org/abs/2612.02269",
+    2026
+  ],
+  [
+    "Towards LLM-KG Symbiosis for Reducing Factual Hallucinations",
+    "Tommaso Dolci, Milos Jovanovik, Katja Hose",
+    "https://arxiv.org/abs/2612.01543",
+    2026
+  ],
+  [
+    "ESAR: How Entropy-Based Methods can improve Hallucination Detection in LLMs",
+    "Jasko Miebs, Falko Baustian",
+    "https://arxiv.org/abs/2612.01308",
+    2026
+  ],
+  [
+    "Seeing Only What Exists: Visibility-Aware Contrastive Learning for Concept-Level Hallucination in Vision-Language Models",
+    "Hikaru Shijo, Yutaka Yoshihama, Yasunori Ishii, Takayoshi Yamashita",
+    "https://arxiv.org/abs/2612.00656",
+    2026
+  ],
+  [
+    "HalluWord: A Benchmark for Word-Level Detection of Self-Generated Hallucinations in Vision-Language Models",
+    "Dengyao Shi, Tianyu Fu, Fei Hu, Anyang Su, Hanning Wang, Shuo Wang, Minghui Wu, Chenxu Zhao, Yang Yang, Zhen Lei",
+    "https://arxiv.org/abs/2611.40884",
+    2026
+  ],
+  [
+    "The Performance--Perception Gap in Hallucination-Risk Visualization",
+    "Ryohei Kamei, Masaki Sakata, Asahi Hentona, Kentaro Kurihara, Kentaro Inui",
+    "https://arxiv.org/abs/2611.39603",
+    2026
+  ],
+  [
+    "Plausible but Ungrounded: Etiology, Detection, and Verification Limits of LLM Hallucination",
+    "Hillsea Rana, Amit Bhola, Piyush Singh, Yash Kumar",
+    "https://arxiv.org/abs/2611.39468",
+    2026
+  ],
+  [
+    "FastDC: Efficient Execution of Hallucination Detection and Correction for Large Language Models",
+    "Jiangneng Li, Xianzhi Zeng, Peiqi Yin, Wenchao Zhou, Gao Cong, Cheng Long",
+    "https://arxiv.org/abs/2611.39311",
+    2026
+  ],
+  [
+    "When Instruction-Visual Binding Weakens: Diagnosing and Mitigating Hallucinations in Large Vision-Language Models",
+    "Jiahui Hu, Bo Liu, Xiaolong Luo, Yuan Xie, Dan Liu, Huamin Wang, Fujun Han",
+    "https://arxiv.org/abs/2611.39304",
+    2026
+  ],
+  [
+    "Tell Models Where to Deviate: Fine-Grained Dynamic Residual Steering for Mitigating Hallucinations in Large Vision-Language Models",
+    "Jiahui Hu, Xiaolong Luo, Huamin Wang, Fujun Han",
+    "https://arxiv.org/abs/2611.38994",
+    2026
   ]
 ]
