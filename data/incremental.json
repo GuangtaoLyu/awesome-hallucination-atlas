@@ -6466,5 +6466,29 @@
     "Jiahui Hu, Xiaolong Luo, Huamin Wang, Fujun Han",
     "https://arxiv.org/abs/2611.38994",
     2026
+  ],
+  [
+    "Seeing Objects Is Not Enough: Mitigating Relation Hallucinations in Vision-Language Models",
+    "Pengfei Wu, Dazhao Du, Zile Wang, Xiaoyi Pang, Jingcai Guo, Jie Zhang, Song Guo",
+    "https://arxiv.org/abs/2612.05017",
+    2026
+  ],
+  [
+    "Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding",
+    "Zhihang Chen, Di Wen, Wenhao Guo, Haiwen Sun, Fei Teng, Chengzhi Wu, Yufan Chen, Ruiping Liu, Junwei Zheng, Lorenzo Venturoli, Pramish Paudel, M. Saquib Sarfraz, Kailun Yang, Luc Van Gool, Danda Pani Paudel, Kunyu Peng",
+    "https://arxiv.org/abs/2612.04816",
+    2026
+  ],
+  [
+    "Beyond the Current Prediction: Tracking Decoding Trajectories for Object Hallucination Detection in LVLMs",
+    "Wenjie Zhao, Jia Li, Ruiyu Mao, Yunhui Guo",
+    "https://arxiv.org/abs/2612.04714",
+    2026
+  ],
+  [
+    "When Text Lies, Patches Don't: Jacobian Lenses for Object Hallucination Detection in Multimodal LLMs",
+    "Davide Bucciarelli, Chongzhe Zhang, Driton Salihu, Marcella Cornia, Lorenzo Baraldi, Feng Liu",
+    "https://arxiv.org/abs/2612.04517",
+    2026
   ]
 ]
