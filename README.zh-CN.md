@@ -72,7 +72,7 @@
 <a id="sec-overview"></a>
 ## 📊 数据概览
 - **论文总数**：`2214` （已去重）
-- **含论文链接**：`2211` · **含全文摘要**：`1647` · **含代码链接**：`1214` · **顶会正式发表**：`1011`
+- **含论文链接**：`2211` · **含全文摘要**：`1647` · **含代码链接**：`1228` · **顶会正式发表**：`1011`
 - 顶会正式发表的论文：**时间与链接优先采用会议官方信息**（DBLP 记录），其余采用 arXiv 信息
 - **覆盖年份**：2018 – 2027
 
@@ -397,8 +397,8 @@
 <details open>
 <summary>📋 评测与 Benchmark 列表 (131 papers — click to collapse / expand)</summary>
 
-- **📋 [HalluWord: A Benchmark for Word-Level Detection of Self-Generated Hallucinations in Vision-Language Models](https://arxiv.org/abs/2611.40884)** · arXiv · VLM · Training-free
-- **📋 [LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark](https://arxiv.org/abs/2611.35892)** · arXiv · VLM · Training-free
+- **📋 [HalluWord: A Benchmark for Word-Level Detection of Self-Generated Hallucinations in Vision-Language Models](https://arxiv.org/abs/2611.40884)** · arXiv · VLM · Training-free · 💻[code](https://github.com/Spell-shi/HalluWord)
+- **📋 [LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark](https://arxiv.org/abs/2611.35892)** · arXiv · VLM · Training-free · 💻[code](https://github.com/hacksider/Deep-Live-Cam)
 - **📋 [One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination](https://arxiv.org/abs/2611.26336)** · arXiv · LLM · Training-free
 - **📋 [InfiHall-Bench: A Benchmark for Hallucination Evaluation in Autoregressive Text-to-Image Generation](https://arxiv.org/abs/2611.18053)** · arXiv · VLM · Training-based · 💻[code](https://github.com/suncosmoss/app-ads.txt)
 - **📋 [They Know Where It Is, But Not What It Says: A Bilingual Hallucination Benchmark of Hadith Recall in Open LLMs](https://arxiv.org/abs/2611.02587)** · arXiv · LLM · Training-free · 💻[code](https://github.com/dayam8696/Hadith-Hallucination-Benchmark)
@@ -556,7 +556,7 @@
 - **📚 [A Survey of Hallucination in Large Language Models](https://doi.org/10.12677/airr.2026.151016)** · Artificial Intelligence and Robotics Research 2026 · LLM · Training-free
 - **📚 [A Concise Review of Hallucinations in LLMs and their Mitigation](https://arxiv.org/abs/2512.02527)** · arXiv · LLM · Training-free
 - **📚 [Mitigating Hallucination in Large Language Models (LLMs): An Application-Oriented Survey on RAG, Reasoning, and Agentic Systems](https://arxiv.org/abs/2510.24476)** · arXiv · LLM · Training-free · 💻[code](https://github.com/ovxncdev/llm-hallucination-normalization)
-- **📚 [Review of Hallucination Understanding in Large Language and Vision Models](https://arxiv.org/abs/2510.00034)** · arXiv · VLM · Training-free
+- **📚 [Review of Hallucination Understanding in Large Language and Vision Models](https://arxiv.org/abs/2510.00034)** · arXiv · VLM · Training-free · 💻[code](https://github.com/yanliang3612/MatSci-Radar)
 - **📚 [LLM-based Agents Suffer from Hallucinations: A Survey of Taxonomy, Methods, and Directions](https://arxiv.org/abs/2509.18970)** · arXiv · LLM · Training-free · 💻[code](https://github.com/nans6/agent-evals)
 - **📚 [A comprehensive taxonomy of hallucinations in Large Language Models](https://arxiv.org/abs/2508.01781)** · arXiv · VLM · Training-free
 - **📚 [🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models](https://doi.org/10.1162/coli.a.16)** · Comput. Linguistics 2025 · LLM · Training-free
