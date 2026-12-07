@@ -6490,5 +6490,17 @@
     "Davide Bucciarelli, Chongzhe Zhang, Driton Salihu, Marcella Cornia, Lorenzo Baraldi, Feng Liu",
     "https://arxiv.org/abs/2612.04517",
     2026
+  ],
+  [
+    "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+    "Yiting Liu, Zhi-Hong Deng",
+    "https://arxiv.org/abs/2612.07587",
+    2026
+  ],
+  [
+    "DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction",
+    "Zepeng Bao, Tao Ruan, Sheng Yan, Luowen Liu, Kun Huang, Qianlong Xie, Xingxing Wang, Tieyun Qian",
+    "https://arxiv.org/abs/2612.06943",
+    2026
   ]
 ]
