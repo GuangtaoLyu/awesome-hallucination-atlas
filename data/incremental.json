@@ -6502,5 +6502,29 @@
     "Zepeng Bao, Tao Ruan, Sheng Yan, Luowen Liu, Kun Huang, Qianlong Xie, Xingxing Wang, Tieyun Qian",
     "https://arxiv.org/abs/2612.06943",
     2026
+  ],
+  [
+    "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+    "Sanjana Ramprasad, Pranav Mani, Chenhao Tan, Byron C. Wallace, Elisa Ferracane",
+    "https://arxiv.org/abs/2612.11636",
+    2026
+  ],
+  [
+    "HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark",
+    "Madhushankha de Silva, Akindu Himan, Dineth Randula, Dilanka Heshan, Thimira Sahan, Nishan Kavinda, Nevidu Jayatilleke, Dasuni Rathnayaka, Nisansa de Silva",
+    "https://arxiv.org/abs/2612.09668",
+    2026
+  ],
+  [
+    "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
+    "Zhisheng Zhang, Qinglin Zhang, Chong Deng, Shengbo Cai, Zewen Zhan, Dan Luo, Qian Chen, Xiangang Li, Zhiyong Wu",
+    "https://arxiv.org/abs/2612.08536",
+    2026
+  ],
+  [
+    "Modality-Decoupled Activation Steering for Hallucination Reduction in Audio-Visual Large Language Models",
+    "Ziqi Zhou, Yuxin Guo, Zengrui Jin, Guangzhi Sun, Chao Zhang",
+    "https://arxiv.org/abs/2612.10491",
+    2026
   ]
 ]
