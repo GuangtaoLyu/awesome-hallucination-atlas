@@ -6,11 +6,11 @@
 >
 > Covers **detection, evaluation, and mitigation** of hallucinations, with multi-dimensional faceted filtering by model type, method type, and year, plus tags for modality and scenario.
 >
-> Taxonomy is auto-labeled from the **full arXiv abstract text** (1653/2220 papers), not just title keywords.
+> Taxonomy is auto-labeled from the **full arXiv abstract text** (1658/2225 papers), not just title keywords.
 
 <p align='center'>
-  <img src='https://img.shields.io/badge/Papers-2220-blue' />
-  <img src='https://img.shields.io/badge/Abstract--based-1653-9cf' />
+  <img src='https://img.shields.io/badge/Papers-2225-blue' />
+  <img src='https://img.shields.io/badge/Abstract--based-1658-9cf' />
   <img src='https://img.shields.io/badge/PRs-Welcome-brightgreen' />
   <img src='https://img.shields.io/static/v1?label=Last%20Update&message=2026-12&color=orange' />
 </p>
@@ -71,8 +71,8 @@ If you find this repository helpful for your research, we would appreciate citat
 
 <a id="sec-overview"></a>
 ## 📊 Data Overview
-- **Total papers**：`2220` (deduplicated)
-- **With paper link**：`2217` · **With abstract**：`1653` · **With code**：`1228` · **Published at venue**：`1011`
+- **Total papers**：`2225` (deduplicated)
+- **With paper link**：`2222` · **With abstract**：`1658` · **With code**：`1228` · **Published at venue**：`1011`
 - For papers published at a venue: time and link prioritize the official conference/journal info (DBLP), otherwise arXiv info is used.
 - **Year range**：2018 – 2027
 
@@ -81,7 +81,7 @@ If you find this repository helpful for your research, we would appreciate citat
 | Year | Count | Share |
 |------|------|------|
 | 2027 | 6 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
-| 2026 | 1020 | `█████████░░░░░░░░░░░` 45.9%
+| 2026 | 1025 | `█████████░░░░░░░░░░░` 46.1%
 | 2025 | 769 | `███████░░░░░░░░░░░░░` 34.6%
 | 2024 | 375 | `███░░░░░░░░░░░░░░░░░` 16.9%
 | 2023 | 31 | `░░░░░░░░░░░░░░░░░░░░` 1.4%
@@ -98,14 +98,14 @@ If you find this repository helpful for your research, we would appreciate citat
 |----------|------|------|
 | **VLM** | Vision-Language Model (LVLM; also covers works that call themselves MLLM but handle only image/video + text) | 854 |
 | **MLLM(Omni)** | Omni / full-modal model (audio / speech / any-to-any) | 69 |
-| **LLM** | Pure text-based LLM | 1297 |
+| **LLM** | Pure text-based LLM | 1302 |
 
 
 ### Method Type
 
 | Method Type | Description | Count |
 |----------|------|------|
-| **Training-free** | Training-free (decoding intervention / attention calibration / representation guidance, etc.) | 1925 |
+| **Training-free** | Training-free (decoding intervention / attention calibration / representation guidance, etc.) | 1930 |
 | **Training-based** | Training-based (preference optimization / fine-tuning / RL, etc.) | 295 |
 
 
@@ -175,7 +175,7 @@ If you find this repository helpful for your research, we would appreciate citat
 | USENIX Security Symposium | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | TNNLS | 1 | `░░░░░░░░░░░░░░░░░░░░` 0.0%
 | Other | 233 | `██░░░░░░░░░░░░░░░░░░` 10.5%
-| arXiv (preprint) | 1179 | `███████████░░░░░░░░░` 53.1%
+| arXiv (preprint) | 1184 | `███████████░░░░░░░░░` 53.2%
 | Unlabeled | 12 | `░░░░░░░░░░░░░░░░░░░░` 0.5%
 
 <details>
@@ -353,10 +353,10 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | CCF Rating | Count | Share |
 |----------|------|------|
-| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 20.9%
+| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 20.8%
 | CCF-B | 243 | `██░░░░░░░░░░░░░░░░░░` 10.9%
 | CCF-C | 36 | `░░░░░░░░░░░░░░░░░░░░` 1.6%
-| Not in CCF | 1478 | `█████████████░░░░░░░` 66.6%
+| Not in CCF | 1483 | `█████████████░░░░░░░` 66.7%
 > 📋 `132` **Benchmark** papers and 📚 `35` **Survey** papers are listed separately (see sections below) and do not affect the method taxonomy.
 
 ---
@@ -584,7 +584,7 @@ Hallucination research is moving fast. These directions are especially hot in 20
 | Year | Papers | File |
 |---|---|---|
 | 2027 | 6 | [2027.md](papers/2027.md) |
-| 2026 | 1020 | [2026.md](papers/2026.md) |
+| 2026 | 1025 | [2026.md](papers/2026.md) |
 | 2025 | 769 | [2025.md](papers/2025.md) |
 | 2024 | 375 | [2024.md](papers/2024.md) |
 | 2023 | 31 | [2023.md](papers/2023.md) |

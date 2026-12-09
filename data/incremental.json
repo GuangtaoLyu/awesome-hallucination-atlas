@@ -6526,5 +6526,35 @@
     "Ziqi Zhou, Yuxin Guo, Zengrui Jin, Guangzhi Sun, Chao Zhang",
     "https://arxiv.org/abs/2612.10491",
     2026
+  ],
+  [
+    "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+    "Sike Xiang, Yuqicheng Zhu, Bohang Sun, Amir Atapour-Abarghouei, Jialin Yu",
+    "https://arxiv.org/abs/2612.13589",
+    2026
+  ],
+  [
+    "Explainable Hallucination Detection for Critical Token Identification Based on Log-probs",
+    "Zohaib Ehtesham, Tatiana Kalganova, Nikolaos Boulgouris",
+    "https://arxiv.org/abs/2612.12952",
+    2026
+  ],
+  [
+    "A Rank-Level Attribution Analysis for Log-Prob-Based Hallucination Detection",
+    "Zohaib Ehtesham, Tatiana Kalganova, Nikolaos Boulgouris",
+    "https://arxiv.org/abs/2612.12950",
+    2026
+  ],
+  [
+    "Measuring the Mistakes: Evaluating Code Hallucinations in LLMs",
+    "Ishan Kavathekar, Sriharini Margapuri, Kritin Maddireddy, Adithya Addepalli Casichetty, Ponnurangam Kumaraguru, Karthik Vaidhyanathan",
+    "https://arxiv.org/abs/2612.12651",
+    2026
+  ],
+  [
+    "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+    "Hansika Aredla, Shoaib Sadiq Salehmohamed, Jinal Prashant Thakkar, Shaik Mohammed Omar, Naveen Bera, Pulijala Sai Nikhila, Kondaguduru Abhiram, Shaik Gayaz Ali, Shalmali Ayachit",
+    "https://arxiv.org/abs/2612.11983",
+    2026
   ]
 ]
