@@ -602,6 +602,10 @@ Hallucination research is moving fast. These directions are especially hot in 20
 
 We welcome new papers, code links, venue info, and taxonomy corrections! Please read [CONTRIBUTING.md](.github/CONTRIBUTING.md).
 
+### Contributors
+
+- [WhymustIhaveaname](https://github.com/WhymustIhaveaname) — suggested the DRIFT paper ([#1](https://github.com/GuangtaoLyu/awesome-hallucination-atlas/pull/1)).
+
 <a id="sec-license"></a>
 ## 📄 License
 

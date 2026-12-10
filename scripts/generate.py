@@ -1051,6 +1051,10 @@ def write_readme(papers, stats, lang):
     L.append(_("We welcome new papers, code links, venue info, and taxonomy corrections! Please read " + contrib_link + ".",
               "欢迎补充论文、代码链接、顶会录取信息、修正分类！请阅读 " + contrib_link + "。"))
     L.append("")
+    L.append("### " + _("Contributors", "贡献者"))
+    L.append("")
+    L.append(_("- [WhymustIhaveaname](https://github.com/WhymustIhaveaname) — suggested the DRIFT paper ([#1](https://github.com/GuangtaoLyu/awesome-hallucination-atlas/pull/1)).", "- [WhymustIhaveaname](https://github.com/WhymustIhaveaname) — 推荐 DRIFT 论文 ([#1](https://github.com/GuangtaoLyu/awesome-hallucination-atlas/pull/1))。"))
+    L.append("")
     L.append('<a id="sec-license"></a>')
     L.append("## 📄 " + _("License", "许可"))
     L.append("")
