@@ -602,10 +602,6 @@
 
 欢迎补充论文、代码链接、顶会录取信息、修正分类！请阅读 [CONTRIBUTING.zh-CN.md](.github/CONTRIBUTING.zh-CN.md)。
 
-### 贡献者
-
-- [WhymustIhaveaname](https://github.com/WhymustIhaveaname) — 推荐 DRIFT 论文 ([#1](https://github.com/GuangtaoLyu/awesome-hallucination-atlas/pull/1))。
-
 <a id="sec-license"></a>
 ## 📄 许可
 
