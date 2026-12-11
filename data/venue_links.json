@@ -6227,5 +6227,7 @@
  "aranklevelattributionanalysisforlogprobbasedhallucinationdetection": "",
  "explainablehallucinationdetectionforcriticaltokenidentificationbasedonlogprobs": "",
  "measuringthemistakesevaluatingcodehallucinationsinllms": "",
- "notallerrorsarefinalhallucinationmitigationastrajectorysearchindiffusionlanguagemodels": ""
+ "notallerrorsarefinalhallucinationmitigationastrajectorysearchindiffusionlanguagemodels": "",
+ "beyondhallucinatedreferencesabenchmarkofragandagenticapproachesforclaimverification": "",
+ "pcdreferencefreedetectionofimpactfulhallucinationsinsuperresolvedmri": ""
 }
