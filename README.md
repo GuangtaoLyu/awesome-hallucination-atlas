@@ -6,11 +6,11 @@
 >
 > Covers **detection, evaluation, and mitigation** of hallucinations, with multi-dimensional faceted filtering by model type, method type, and year, plus tags for modality and scenario.
 >
-> Taxonomy is auto-labeled from the **full arXiv abstract text** (1660/2227 papers), not just title keywords.
+> Taxonomy is auto-labeled from the **full arXiv abstract text** (1667/2234 papers), not just title keywords.
 
 <p align='center'>
-  <img src='https://img.shields.io/badge/Papers-2227-blue' />
-  <img src='https://img.shields.io/badge/Abstract--based-1660-9cf' />
+  <img src='https://img.shields.io/badge/Papers-2234-blue' />
+  <img src='https://img.shields.io/badge/Abstract--based-1667-9cf' />
   <img src='https://img.shields.io/badge/PRs-Welcome-brightgreen' />
   <img src='https://img.shields.io/static/v1?label=Last%20Update&message=2026-12&color=orange' />
 </p>
@@ -71,8 +71,8 @@ If you find this repository helpful for your research, we would appreciate citat
 
 <a id="sec-overview"></a>
 ## 📊 Data Overview
-- **Total papers**：`2227` (deduplicated)
-- **With paper link**：`2224` · **With abstract**：`1660` · **With code**：`1228` · **Published at venue**：`1011`
+- **Total papers**：`2234` (deduplicated)
+- **With paper link**：`2231` · **With abstract**：`1667` · **With code**：`1241` · **Published at venue**：`1011`
 - For papers published at a venue: time and link prioritize the official conference/journal info (DBLP), otherwise arXiv info is used.
 - **Year range**：2018 – 2027
 
@@ -81,8 +81,8 @@ If you find this repository helpful for your research, we would appreciate citat
 | Year | Count | Share |
 |------|------|------|
 | 2027 | 6 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
-| 2026 | 1027 | `█████████░░░░░░░░░░░` 46.1%
-| 2025 | 769 | `███████░░░░░░░░░░░░░` 34.5%
+| 2026 | 1034 | `█████████░░░░░░░░░░░` 46.3%
+| 2025 | 769 | `███████░░░░░░░░░░░░░` 34.4%
 | 2024 | 375 | `███░░░░░░░░░░░░░░░░░` 16.8%
 | 2023 | 31 | `░░░░░░░░░░░░░░░░░░░░` 1.4%
 | 2022 | 7 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
@@ -96,16 +96,16 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | Model Type | Description | Count |
 |----------|------|------|
-| **VLM** | Vision-Language Model (LVLM; also covers works that call themselves MLLM but handle only image/video + text) | 855 |
+| **VLM** | Vision-Language Model (LVLM; also covers works that call themselves MLLM but handle only image/video + text) | 860 |
 | **MLLM(Omni)** | Omni / full-modal model (audio / speech / any-to-any) | 69 |
-| **LLM** | Pure text-based LLM | 1303 |
+| **LLM** | Pure text-based LLM | 1305 |
 
 
 ### Method Type
 
 | Method Type | Description | Count |
 |----------|------|------|
-| **Training-free** | Training-free (decoding intervention / attention calibration / representation guidance, etc.) | 1931 |
+| **Training-free** | Training-free (decoding intervention / attention calibration / representation guidance, etc.) | 1938 |
 | **Training-based** | Training-based (preference optimization / fine-tuning / RL, etc.) | 296 |
 
 
@@ -118,7 +118,7 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | Venue / Journal | Count | Share |
 |-------------|------|------|
-| ACL | 153 | `█░░░░░░░░░░░░░░░░░░░` 6.9%
+| ACL | 153 | `█░░░░░░░░░░░░░░░░░░░` 6.8%
 | EMNLP | 114 | `█░░░░░░░░░░░░░░░░░░░` 5.1%
 | AAAI | 65 | `█░░░░░░░░░░░░░░░░░░░` 2.9%
 | CVPR | 65 | `█░░░░░░░░░░░░░░░░░░░` 2.9%
@@ -174,8 +174,8 @@ If you find this repository helpful for your research, we would appreciate citat
 | Tiny Papers @ ICLR | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | USENIX Security Symposium | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | TNNLS | 1 | `░░░░░░░░░░░░░░░░░░░░` 0.0%
-| Other | 233 | `██░░░░░░░░░░░░░░░░░░` 10.5%
-| arXiv (preprint) | 1186 | `███████████░░░░░░░░░` 53.3%
+| Other | 233 | `██░░░░░░░░░░░░░░░░░░` 10.4%
+| arXiv (preprint) | 1193 | `███████████░░░░░░░░░` 53.4%
 | Unlabeled | 12 | `░░░░░░░░░░░░░░░░░░░░` 0.5%
 
 <details>
@@ -353,10 +353,10 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | CCF Rating | Count | Share |
 |----------|------|------|
-| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 20.8%
+| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 20.7%
 | CCF-B | 243 | `██░░░░░░░░░░░░░░░░░░` 10.9%
 | CCF-C | 36 | `░░░░░░░░░░░░░░░░░░░░` 1.6%
-| Not in CCF | 1485 | `█████████████░░░░░░░` 66.7%
+| Not in CCF | 1492 | `█████████████░░░░░░░` 66.8%
 > 📋 `133` **Benchmark** papers and 📚 `35` **Survey** papers are listed separately (see sections below) and do not affect the method taxonomy.
 
 ---
@@ -385,7 +385,7 @@ Hallucination research is moving fast. These directions are especially hot in 20
 
 - **Agentic AI / Multi-Agent** — 144 papers tagged `Agent`.
 - **RAG / Faithfulness** — 183 papers tagged `RAG`.
-- **Reasoning Models** — 419 papers tagged `Reasoning`.
+- **Reasoning Models** — 422 papers tagged `Reasoning`.
 - **Embodied / World Model** — 22 papers tagged `Embodied`.
 
 ---
@@ -398,7 +398,7 @@ Hallucination research is moving fast. These directions are especially hot in 20
 <summary>📋 Benchmark List (133 papers — click to collapse / expand)</summary>
 
 - **📋 [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](https://arxiv.org/abs/2612.14537)** · arXiv · LLM · Training-free
-- **📋 [HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark](https://arxiv.org/abs/2612.09668)** · arXiv · LLM · Training-free
+- **📋 [HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark](https://arxiv.org/abs/2612.09668)** · arXiv · LLM · Training-free · 💻[code](https://github.com/AkinduH/hallusination-webapp)
 - **📋 [HalluWord: A Benchmark for Word-Level Detection of Self-Generated Hallucinations in Vision-Language Models](https://arxiv.org/abs/2611.40884)** · arXiv · VLM · Training-free · 💻[code](https://github.com/Spell-shi/HalluWord)
 - **📋 [LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark](https://arxiv.org/abs/2611.35892)** · arXiv · VLM · Training-free · 💻[code](https://github.com/hacksider/Deep-Live-Cam)
 - **📋 [One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination](https://arxiv.org/abs/2611.26336)** · arXiv · LLM · Training-free
@@ -585,7 +585,7 @@ Hallucination research is moving fast. These directions are especially hot in 20
 | Year | Papers | File |
 |---|---|---|
 | 2027 | 6 | [2027.md](papers/2027.md) |
-| 2026 | 1027 | [2026.md](papers/2026.md) |
+| 2026 | 1034 | [2026.md](papers/2026.md) |
 | 2025 | 769 | [2025.md](papers/2025.md) |
 | 2024 | 375 | [2024.md](papers/2024.md) |
 | 2023 | 31 | [2023.md](papers/2023.md) |

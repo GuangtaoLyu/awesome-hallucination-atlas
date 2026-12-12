@@ -6,11 +6,11 @@
 >
 > 涵盖幻觉的**检测、评测与缓解**方法，支持按模型类型、方法类型、年份多维交叉筛选，并以标签补充模态与场景。
 >
-> 分类标注基于 **arXiv 论文摘要全文**自动分析（覆盖 1660/2227 篇），非仅标题关键词。
+> 分类标注基于 **arXiv 论文摘要全文**自动分析（覆盖 1667/2234 篇），非仅标题关键词。
 
 <p align='center'>
-  <img src='https://img.shields.io/badge/Papers-2227-blue' />
-  <img src='https://img.shields.io/badge/Abstract--based-1660-9cf' />
+  <img src='https://img.shields.io/badge/Papers-2234-blue' />
+  <img src='https://img.shields.io/badge/Abstract--based-1667-9cf' />
   <img src='https://img.shields.io/badge/PRs-Welcome-brightgreen' />
   <img src='https://img.shields.io/static/v1?label=Last%20Update&message=2026-12&color=orange' />
 </p>
@@ -71,8 +71,8 @@
 
 <a id="sec-overview"></a>
 ## 📊 数据概览
-- **论文总数**：`2227` （已去重）
-- **含论文链接**：`2224` · **含全文摘要**：`1660` · **含代码链接**：`1228` · **顶会正式发表**：`1011`
+- **论文总数**：`2234` （已去重）
+- **含论文链接**：`2231` · **含全文摘要**：`1667` · **含代码链接**：`1241` · **顶会正式发表**：`1011`
 - 顶会正式发表的论文：**时间与链接优先采用会议官方信息**（DBLP 记录），其余采用 arXiv 信息
 - **覆盖年份**：2018 – 2027
 
@@ -81,8 +81,8 @@
 | 年份 | 数量 | 占比 |
 |------|------|------|
 | 2027 | 6 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
-| 2026 | 1027 | `█████████░░░░░░░░░░░` 46.1%
-| 2025 | 769 | `███████░░░░░░░░░░░░░` 34.5%
+| 2026 | 1034 | `█████████░░░░░░░░░░░` 46.3%
+| 2025 | 769 | `███████░░░░░░░░░░░░░` 34.4%
 | 2024 | 375 | `███░░░░░░░░░░░░░░░░░` 16.8%
 | 2023 | 31 | `░░░░░░░░░░░░░░░░░░░░` 1.4%
 | 2022 | 7 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
@@ -96,16 +96,16 @@
 
 | 模型类型 | 说明 | 数量 |
 |----------|------|------|
-| **VLM** | 视觉语言模型（LVLM，含自称 MLLM 但仅处理图像/视频+文本的工作） | 855 |
+| **VLM** | 视觉语言模型（LVLM，含自称 MLLM 但仅处理图像/视频+文本的工作） | 860 |
 | **MLLM(Omni)** | 全模态模型（Omni：音频 / 语音 / any-to-any） | 69 |
-| **LLM** | 纯语言大模型 | 1303 |
+| **LLM** | 纯语言大模型 | 1305 |
 
 
 ### 按方法类型分布
 
 | 方法类型 | 说明 | 数量 |
 |----------|------|------|
-| **Training-free** | 免训练（解码干预 / 注意力校准 / 表征引导等） | 1931 |
+| **Training-free** | 免训练（解码干预 / 注意力校准 / 表征引导等） | 1938 |
 | **Training-based** | 基于训练（偏好优化 / 微调 / 强化学习等） | 296 |
 
 
@@ -118,7 +118,7 @@
 
 | 会议 / 期刊 | 数量 | 占比 |
 |-------------|------|------|
-| ACL | 153 | `█░░░░░░░░░░░░░░░░░░░` 6.9%
+| ACL | 153 | `█░░░░░░░░░░░░░░░░░░░` 6.8%
 | EMNLP | 114 | `█░░░░░░░░░░░░░░░░░░░` 5.1%
 | AAAI | 65 | `█░░░░░░░░░░░░░░░░░░░` 2.9%
 | CVPR | 65 | `█░░░░░░░░░░░░░░░░░░░` 2.9%
@@ -174,8 +174,8 @@
 | Tiny Papers @ ICLR | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | USENIX Security Symposium | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | TNNLS | 1 | `░░░░░░░░░░░░░░░░░░░░` 0.0%
-| 其他 | 233 | `██░░░░░░░░░░░░░░░░░░` 10.5%
-| arXiv（预印本） | 1186 | `███████████░░░░░░░░░` 53.3%
+| 其他 | 233 | `██░░░░░░░░░░░░░░░░░░` 10.4%
+| arXiv（预印本） | 1193 | `███████████░░░░░░░░░` 53.4%
 | 未标注 | 12 | `░░░░░░░░░░░░░░░░░░░░` 0.5%
 
 <details>
@@ -353,10 +353,10 @@
 
 | CCF 评级 | 数量 | 占比 |
 |----------|------|------|
-| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 20.8%
+| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 20.7%
 | CCF-B | 243 | `██░░░░░░░░░░░░░░░░░░` 10.9%
 | CCF-C | 36 | `░░░░░░░░░░░░░░░░░░░░` 1.6%
-| 未收录 | 1485 | `█████████████░░░░░░░` 66.7%
+| 未收录 | 1492 | `█████████████░░░░░░░` 66.8%
 > 📋 另有 `133` 篇 **评测 / Benchmark** 论文、📚 `35` 篇 **综述 Survey** 论文，作为独立标记单独列出（见下方对应小节），不占用方法分类。
 
 ---
@@ -385,7 +385,7 @@
 
 - **智能体（Agentic AI / Multi-Agent）** — 共 144 篇带 `Agent` 标签。
 - **检索增强生成（RAG / 忠实性）** — 共 183 篇带 `RAG` 标签。
-- **推理模型** — 共 419 篇带 `Reasoning` 标签。
+- **推理模型** — 共 422 篇带 `Reasoning` 标签。
 - **具身 / 世界模型** — 共 22 篇带 `Embodied` 标签。
 
 ---
@@ -398,7 +398,7 @@
 <summary>📋 评测与 Benchmark 列表 (133 papers — click to collapse / expand)</summary>
 
 - **📋 [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](https://arxiv.org/abs/2612.14537)** · arXiv · LLM · Training-free
-- **📋 [HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark](https://arxiv.org/abs/2612.09668)** · arXiv · LLM · Training-free
+- **📋 [HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark](https://arxiv.org/abs/2612.09668)** · arXiv · LLM · Training-free · 💻[code](https://github.com/AkinduH/hallusination-webapp)
 - **📋 [HalluWord: A Benchmark for Word-Level Detection of Self-Generated Hallucinations in Vision-Language Models](https://arxiv.org/abs/2611.40884)** · arXiv · VLM · Training-free · 💻[code](https://github.com/Spell-shi/HalluWord)
 - **📋 [LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark](https://arxiv.org/abs/2611.35892)** · arXiv · VLM · Training-free · 💻[code](https://github.com/hacksider/Deep-Live-Cam)
 - **📋 [One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination](https://arxiv.org/abs/2611.26336)** · arXiv · LLM · Training-free
@@ -585,7 +585,7 @@
 | 年份 | 篇数 | 分册 |
 |---|---|---|
 | 2027 | 6 | [2027.md](papers/2027.md) |
-| 2026 | 1027 | [2026.md](papers/2026.md) |
+| 2026 | 1034 | [2026.md](papers/2026.md) |
 | 2025 | 769 | [2025.md](papers/2025.md) |
 | 2024 | 375 | [2024.md](papers/2024.md) |
 | 2023 | 31 | [2023.md](papers/2023.md) |

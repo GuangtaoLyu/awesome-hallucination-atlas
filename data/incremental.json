@@ -6568,5 +6568,47 @@
     "Manuela Bergau, Moritz Lange, Rafet Sifa",
     "https://arxiv.org/abs/2612.14537",
     2026
+  ],
+  [
+    "Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models",
+    "Cristian Rodriguez Albagli, Brianna Mitchell, Mugdha Daftardar, Hardik Kolisetty",
+    "https://arxiv.org/abs/2612.17197",
+    2026
+  ],
+  [
+    "CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation",
+    "Robert Chandler, Luoxiao Yang, Xueli Chen, Moi Hoon Yap, Xinqi Fan",
+    "https://arxiv.org/abs/2612.16828",
+    2026
+  ],
+  [
+    "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
+    "Tianbo Wang, Yuqing Ma, Lingyan Meng, Zhange Zhang, Kewei Liao, Jian Yang, Simin Li, Jinyang Guo, Xianglong Liu",
+    "https://arxiv.org/abs/2612.16740",
+    2026
+  ],
+  [
+    "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement",
+    "Yaying Chen, Kelu Yao, Zhenxin Qin, Junxiao Xue, Chenghui Lv, Yekai Huang, Xiangyang Miao, Shanji Liu, Wen Shen, Chao Li",
+    "https://arxiv.org/abs/2612.16722",
+    2026
+  ],
+  [
+    "RoCA: Recover-or-Calibrate Ambiguity-Aware Decoding for Hallucination Mitigation in Large Vision-Language Models",
+    "Jingyu Zhong, Ronghua Shang, Weitong Zhang, Shasha Mao, Jie Feng",
+    "https://arxiv.org/abs/2612.16296",
+    2026
+  ],
+  [
+    "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
+    "Mina Mikhael, Vadim Borisov",
+    "https://arxiv.org/abs/2612.16213",
+    2026
+  ],
+  [
+    "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+    "Zhongxiang Xie, Shuangxi Miao, Pinzhou Guan, Yelu Zeng, Wei Su, Jianxi Huang, Pedram Ghamisi, Jón Atli Benediktsson, Jing Yao",
+    "https://arxiv.org/abs/2612.16118",
+    2026
   ]
 ]
