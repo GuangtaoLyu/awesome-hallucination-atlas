@@ -6610,5 +6610,35 @@
     "Zhongxiang Xie, Shuangxi Miao, Pinzhou Guan, Yelu Zeng, Wei Su, Jianxi Huang, Pedram Ghamisi, Jón Atli Benediktsson, Jing Yao",
     "https://arxiv.org/abs/2612.16118",
     2026
+  ],
+  [
+    "InVEST: Steering from Internal Visual Evidence to Mitigate Hallucinations in Large Vision-Language Models",
+    "Zhenyu Ding, Tengyue Xiao, Fengyuan Li, Dengpeng Wu, Zixuan Chen, Yuechen Lin, Haoying Wang, Ning Ding",
+    "https://arxiv.org/abs/2612.20913",
+    2026
+  ],
+  [
+    "One Model, Two Failure Modes: Near-Orthogonal Hallucination Directions in Large Vision-Language Models",
+    "Ming Feng, guanghui Pan, Liao Wenjie, Jiaqing Lyu, Liangjie Zhao",
+    "https://arxiv.org/abs/2612.20803",
+    2026
+  ],
+  [
+    "CrossExam: A Checklist-Based Benchmark for Diagnosing Perceptual Hallucinations in Multimodal LLMs",
+    "Yihui Zhang, Xiang Feng, Chi Zhang, Xiangrui Yue, Kewei Wang, Yufei Xu, Xin Liao, Xinbo Gao, Jing Zhang",
+    "https://arxiv.org/abs/2612.20789",
+    2026
+  ],
+  [
+    "QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs",
+    "Tianbo Wang, Lingyan Meng, Yuqing Ma, Zhange Zhang, Jian Yang, Jinyang Guo, Aishan Liu, Xianglong Liu",
+    "https://arxiv.org/abs/2612.17917",
+    2026
+  ],
+  [
+    "Localized Uncertainty in LLM-Generated Code: Hidden-State Signals for Hallucination Detection",
+    "Yuzhe Ou, Yifan Zhang, Tianhao Wang, Leyang Zeng, Ryan Juramongkol, Haipeng Cai, Feng Chen",
+    "https://arxiv.org/abs/2612.17685",
+    2026
   ]
 ]
