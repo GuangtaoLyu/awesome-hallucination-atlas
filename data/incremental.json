@@ -6640,5 +6640,17 @@
     "Yuzhe Ou, Yifan Zhang, Tianhao Wang, Leyang Zeng, Ryan Juramongkol, Haipeng Cai, Feng Chen",
     "https://arxiv.org/abs/2612.17685",
     2026
+  ],
+  [
+    "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models",
+    "Juncong Xiang, Qingmei Tang, Xiulei Wang, Mengmeng Wang, Jiahao Liu, Jiaxuan Lu",
+    "https://arxiv.org/abs/2612.22157",
+    2026
+  ],
+  [
+    "When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs",
+    "Jung-Yeon Lee, Jae-Ho Lee, Gyeong-Moon Park",
+    "https://arxiv.org/abs/2612.21914",
+    2026
   ]
 ]
