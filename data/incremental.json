@@ -6652,5 +6652,17 @@
     "Jung-Yeon Lee, Jae-Ho Lee, Gyeong-Moon Park",
     "https://arxiv.org/abs/2612.21914",
     2026
+  ],
+  [
+    "Mitigating Hallucinations in Multi-Turn Visual Question Answering via History-Vision Mixture Decoding",
+    "Ziheng Ren, Qian Gao",
+    "https://arxiv.org/abs/2612.24565",
+    2026
+  ],
+  [
+    "From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation",
+    "Wenqi Liu, Hongxin He, Yunxiao Wang, Xuemeng Song, Yupeng Hu, Yinwei Wei",
+    "https://arxiv.org/abs/2612.24442",
+    2026
   ]
 ]
