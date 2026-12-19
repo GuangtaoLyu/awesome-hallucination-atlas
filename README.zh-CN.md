@@ -72,7 +72,7 @@
 <a id="sec-overview"></a>
 ## 📊 数据概览
 - **论文总数**：`2245` （已去重）
-- **含论文链接**：`2242` · **含全文摘要**：`1678` · **含代码链接**：`1241` · **顶会正式发表**：`1011`
+- **含论文链接**：`2242` · **含全文摘要**：`1678` · **含代码链接**：`1249` · **顶会正式发表**：`1011`
 - 顶会正式发表的论文：**时间与链接优先采用会议官方信息**（DBLP 记录），其余采用 arXiv 信息
 - **覆盖年份**：2018 – 2027
 
@@ -397,7 +397,7 @@
 <details open>
 <summary>📋 评测与 Benchmark 列表 (134 papers — click to collapse / expand)</summary>
 
-- **📋 [CrossExam: A Checklist-Based Benchmark for Diagnosing Perceptual Hallucinations in Multimodal LLMs](https://arxiv.org/abs/2612.20789)** · arXiv · VLM · Training-free
+- **📋 [CrossExam: A Checklist-Based Benchmark for Diagnosing Perceptual Hallucinations in Multimodal LLMs](https://arxiv.org/abs/2612.20789)** · arXiv · VLM · Training-free · 💻[code](https://github.com/MiliLab/CrossExam)
 - **📋 [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](https://arxiv.org/abs/2612.14537)** · arXiv · LLM · Training-free
 - **📋 [HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark](https://arxiv.org/abs/2612.09668)** · arXiv · LLM · Training-free · 💻[code](https://github.com/AkinduH/hallusination-webapp)
 - **📋 [HalluWord: A Benchmark for Word-Level Detection of Self-Generated Hallucinations in Vision-Language Models](https://arxiv.org/abs/2611.40884)** · arXiv · VLM · Training-free · 💻[code](https://github.com/Spell-shi/HalluWord)
