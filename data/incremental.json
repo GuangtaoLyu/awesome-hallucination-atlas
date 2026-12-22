@@ -6682,5 +6682,77 @@
     "Ruining Yang, Nick Nikiforakis",
     "https://arxiv.org/abs/2612.29676",
     2026
+  ],
+  [
+    "Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction",
+    "Haonan Qin, Xiao Song, Ruiying Chen, Caifeng Shan, Yuqi Fang",
+    "https://arxiv.org/abs/2612.34602",
+    2026
+  ],
+  [
+    "Standard Evaluation Metrics for Generative Image Models Do Not Isolate and May Reward Hallucinations",
+    "Andreas Sideras, Elias Zavitsanos, George Vouros, Georgios Paliouras",
+    "https://arxiv.org/abs/2612.34588",
+    2026
+  ],
+  [
+    "The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning",
+    "Chaehee Song, Seokil Ham, Wonjun Lee, Changick Kim",
+    "https://arxiv.org/abs/2612.34553",
+    2026
+  ],
+  [
+    "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
+    "Ryuhei Miyazato, Shunsuke Kitada, Satoshi Hara",
+    "https://arxiv.org/abs/2612.34542",
+    2026
+  ],
+  [
+    "Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs",
+    "Steffen Castle, Maximilian Dustin Nasert, Christopher Ebert, Leonhard Hennig, Sebastian Möller, Nils Feldhus",
+    "https://arxiv.org/abs/2612.34434",
+    2026
+  ],
+  [
+    "How Reliable Are LLMs on Arabic Content? A Survey of Hallucination",
+    "Aisha Alansari, Hamzah Luqman",
+    "https://arxiv.org/abs/2612.33513",
+    2026
+  ],
+  [
+    "CounterSign: Selective Correction of Object Hallucinations in Large Vision-Language Models Using Internal Signals",
+    "Yufei Wang, Jie Wang, Yuchen Deng, Shixun Zhang, Weicheng Xue, Yuxing Han",
+    "https://arxiv.org/abs/2612.33263",
+    2026
+  ],
+  [
+    "Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models",
+    "Jiacheng Huang, Tao Han, Ning Yu, Xiaoyin Yi",
+    "https://arxiv.org/abs/2612.33133",
+    2026
+  ],
+  [
+    "Not Every ROI Is Reliable Evidence: Graph-Guided Counterfactual Calibration for Medical Hallucination Mitigation in Multimodal Large Language Models",
+    "Rui Hao, Qiankun Li, Ying Chen, Jie Zhang, Zhigang Zeng",
+    "https://arxiv.org/abs/2612.32899",
+    2026
+  ],
+  [
+    "$π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse",
+    "Teerth Sharma",
+    "https://arxiv.org/abs/2612.32432",
+    2026
+  ],
+  [
+    "LiMo: Cross-Scale Collaboration for Mitigating Hallucinations in Large Vision-Language Models",
+    "Zhiqi Li, Hanzu Zhang, Wei Suo, Ji Ma, Mingyu Fu, Peng Wang",
+    "https://arxiv.org/abs/2612.32219",
+    2026
+  ],
+  [
+    "FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs",
+    "Nguyen Duc Minh, Vu Tran Xuan, Duc Thang Nguyen, Vu Minh Hieu Phan, Huynh Thi Thanh Binh, Flora D. Salim, Anh-Dung Dinh",
+    "https://arxiv.org/abs/2612.32055",
+    2026
   ]
 ]
