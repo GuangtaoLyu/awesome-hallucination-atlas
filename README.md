@@ -6,11 +6,11 @@
 >
 > Covers **detection, evaluation, and mitigation** of hallucinations, with multi-dimensional faceted filtering by model type, method type, and year, plus tags for modality and scenario.
 >
-> Taxonomy is auto-labeled from the **full arXiv abstract text** (1693/2260 papers), not just title keywords.
+> Taxonomy is auto-labeled from the **full arXiv abstract text** (1701/2268 papers), not just title keywords.
 
 <p align='center'>
-  <img src='https://img.shields.io/badge/Papers-2260-blue' />
-  <img src='https://img.shields.io/badge/Abstract--based-1693-9cf' />
+  <img src='https://img.shields.io/badge/Papers-2268-blue' />
+  <img src='https://img.shields.io/badge/Abstract--based-1701-9cf' />
   <img src='https://img.shields.io/badge/PRs-Welcome-brightgreen' />
   <img src='https://img.shields.io/static/v1?label=Last%20Update&message=2026-12&color=orange' />
 </p>
@@ -71,8 +71,8 @@ If you find this repository helpful for your research, we would appreciate citat
 
 <a id="sec-overview"></a>
 ## 📊 Data Overview
-- **Total papers**：`2260` (deduplicated)
-- **With paper link**：`2257` · **With abstract**：`1693` · **With code**：`1249` · **Published at venue**：`1011`
+- **Total papers**：`2268` (deduplicated)
+- **With paper link**：`2265` · **With abstract**：`1701` · **With code**：`1249` · **Published at venue**：`1013`
 - For papers published at a venue: time and link prioritize the official conference/journal info (DBLP), otherwise arXiv info is used.
 - **Year range**：2018 – 2027
 
@@ -80,10 +80,10 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | Year | Count | Share |
 |------|------|------|
-| 2027 | 6 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
-| 2026 | 1060 | `█████████░░░░░░░░░░░` 46.9%
-| 2025 | 769 | `███████░░░░░░░░░░░░░` 34.0%
-| 2024 | 375 | `███░░░░░░░░░░░░░░░░░` 16.6%
+| 2027 | 7 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
+| 2026 | 1067 | `█████████░░░░░░░░░░░` 47.0%
+| 2025 | 769 | `███████░░░░░░░░░░░░░` 33.9%
+| 2024 | 375 | `███░░░░░░░░░░░░░░░░░` 16.5%
 | 2023 | 31 | `░░░░░░░░░░░░░░░░░░░░` 1.4%
 | 2022 | 7 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
 | 2021 | 5 | `░░░░░░░░░░░░░░░░░░░░` 0.2%
@@ -96,16 +96,16 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | Model Type | Description | Count |
 |----------|------|------|
-| **VLM** | Vision-Language Model (LVLM; also covers works that call themselves MLLM but handle only image/video + text) | 875 |
+| **VLM** | Vision-Language Model (LVLM; also covers works that call themselves MLLM but handle only image/video + text) | 882 |
 | **MLLM(Omni)** | Omni / full-modal model (audio / speech / any-to-any) | 70 |
-| **LLM** | Pure text-based LLM | 1315 |
+| **LLM** | Pure text-based LLM | 1316 |
 
 
 ### Method Type
 
 | Method Type | Description | Count |
 |----------|------|------|
-| **Training-free** | Training-free (decoding intervention / attention calibration / representation guidance, etc.) | 1960 |
+| **Training-free** | Training-free (decoding intervention / attention calibration / representation guidance, etc.) | 1968 |
 | **Training-based** | Training-based (preference optimization / fine-tuning / RL, etc.) | 300 |
 
 
@@ -118,8 +118,8 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | Venue / Journal | Count | Share |
 |-------------|------|------|
-| ACL | 153 | `█░░░░░░░░░░░░░░░░░░░` 6.8%
-| EMNLP | 114 | `█░░░░░░░░░░░░░░░░░░░` 5.0%
+| ACL | 153 | `█░░░░░░░░░░░░░░░░░░░` 6.7%
+| EMNLP | 115 | `█░░░░░░░░░░░░░░░░░░░` 5.1%
 | AAAI | 65 | `█░░░░░░░░░░░░░░░░░░░` 2.9%
 | CVPR | 65 | `█░░░░░░░░░░░░░░░░░░░` 2.9%
 | NeurIPS | 45 | `░░░░░░░░░░░░░░░░░░░░` 2.0%
@@ -139,9 +139,9 @@ If you find this repository helpful for your research, we would appreciate citat
 | WWW | 8 | `░░░░░░░░░░░░░░░░░░░░` 0.4%
 | Comput. Linguistics | 7 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
 | IJCAI | 6 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
+| KDD | 6 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
 | IJCNN | 5 | `░░░░░░░░░░░░░░░░░░░░` 0.2%
 | INTERSPEECH | 5 | `░░░░░░░░░░░░░░░░░░░░` 0.2%
-| KDD | 5 | `░░░░░░░░░░░░░░░░░░░░` 0.2%
 | ICME | 4 | `░░░░░░░░░░░░░░░░░░░░` 0.2%
 | IJCV | 4 | `░░░░░░░░░░░░░░░░░░░░` 0.2%
 | Lecture Notes in Computer Science | 4 | `░░░░░░░░░░░░░░░░░░░░` 0.2%
@@ -175,7 +175,7 @@ If you find this repository helpful for your research, we would appreciate citat
 | USENIX Security Symposium | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | TNNLS | 1 | `░░░░░░░░░░░░░░░░░░░░` 0.0%
 | Other | 233 | `██░░░░░░░░░░░░░░░░░░` 10.3%
-| arXiv (preprint) | 1219 | `███████████░░░░░░░░░` 53.9%
+| arXiv (preprint) | 1225 | `███████████░░░░░░░░░` 54.0%
 | Unlabeled | 12 | `░░░░░░░░░░░░░░░░░░░░` 0.5%
 
 <details>
@@ -353,10 +353,10 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | CCF Rating | Count | Share |
 |----------|------|------|
-| CCF-A | 463 | `████░░░░░░░░░░░░░░░░` 20.5%
-| CCF-B | 243 | `██░░░░░░░░░░░░░░░░░░` 10.8%
+| CCF-A | 464 | `████░░░░░░░░░░░░░░░░` 20.5%
+| CCF-B | 244 | `██░░░░░░░░░░░░░░░░░░` 10.8%
 | CCF-C | 36 | `░░░░░░░░░░░░░░░░░░░░` 1.6%
-| Not in CCF | 1518 | `█████████████░░░░░░░` 67.2%
+| Not in CCF | 1524 | `█████████████░░░░░░░` 67.2%
 > 📋 `134` **Benchmark** papers and 📚 `36` **Survey** papers are listed separately (see sections below) and do not affect the method taxonomy.
 
 ---
@@ -383,9 +383,9 @@ Each paper is labeled along **3 dimensions** (model type / method type / year, a
 
 Hallucination research is moving fast. These directions are especially hot in 2025–2026 and well-covered by this atlas (paper counts are auto-computed from real tags):
 
-- **Agentic AI / Multi-Agent** — 145 papers tagged `Agent`.
-- **RAG / Faithfulness** — 184 papers tagged `RAG`.
-- **Reasoning Models** — 428 papers tagged `Reasoning`.
+- **Agentic AI / Multi-Agent** — 147 papers tagged `Agent`.
+- **RAG / Faithfulness** — 185 papers tagged `RAG`.
+- **Reasoning Models** — 429 papers tagged `Reasoning`.
 - **Embodied / World Model** — 22 papers tagged `Embodied`.
 
 ---
@@ -586,8 +586,8 @@ Hallucination research is moving fast. These directions are especially hot in 20
 
 | Year | Papers | File |
 |---|---|---|
-| 2027 | 6 | [2027.md](papers/2027.md) |
-| 2026 | 1060 | [2026.md](papers/2026.md) |
+| 2027 | 7 | [2027.md](papers/2027.md) |
+| 2026 | 1067 | [2026.md](papers/2026.md) |
 | 2025 | 769 | [2025.md](papers/2025.md) |
 | 2024 | 375 | [2024.md](papers/2024.md) |
 | 2023 | 31 | [2023.md](papers/2023.md) |

@@ -6766,5 +6766,53 @@
     "Xian Li, Hongwei Zhu, Yuanhe Tian, Tianyu Li, Guoqing Wang, Yan Song",
     "https://arxiv.org/abs/2612.40377",
     2026
+  ],
+  [
+    "The Confidence Trap in Diffusion MLLMs: How Unmasking Order Shapes Visual Hallucination",
+    "Yuxuan Fu, Ruiqing Wang, Xiaoyu Tan, Teqi Hao, Shaojie Shi, Xihe Qiu",
+    "https://arxiv.org/abs/2612.44766",
+    2026
+  ],
+  [
+    "Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs",
+    "Yukun He, Ke Liang, Tianrui Liu, Xiaoli Liang, Jun-Jie Huang",
+    "https://arxiv.org/abs/2612.44641",
+    2026
+  ],
+  [
+    "Beyond Complex Agents: A Simple Premise Check for Hallucination-Aware VQA",
+    "Michael Diskin, Artem Shelmanov",
+    "https://arxiv.org/abs/2612.43800",
+    2026
+  ],
+  [
+    "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+    "Xiao Song, Ruiying Chen, Haonan Qin, Jianyuan Huang, Yuqi Fang, Caifeng Shan",
+    "https://arxiv.org/abs/2612.42974",
+    2026
+  ],
+  [
+    "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
+    "Erdem Atak, Zeynep Bakanoğulları, Ahmet Baran Dinçoğuz, Hakan Emekçi, Murat Karakaya",
+    "https://arxiv.org/abs/2612.42876",
+    2026
+  ],
+  [
+    "Unlocking What MLLMs Already See for Hallucination Mitigation",
+    "Yifeng Yang, Jubo Feng, Zhaoyu Zeng, Xinbing Wang, Nanyang Ye",
+    "https://arxiv.org/abs/2612.42597",
+    2026
+  ],
+  [
+    "An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space",
+    "Zixuan Qin, Leilei Gan, Sheng Guo, Fei Wu",
+    "https://arxiv.org/abs/2612.43164",
+    2026
+  ],
+  [
+    "Evidence-Constrained Latent Energy Decoding for Biomedical Hallucination Mitigation in Multimodal Large Language Models",
+    "Qiankun Li, Rui Hao, Weizhi Liu, Feng He, Zengxiang Li, Viktor Schlegel",
+    "https://arxiv.org/abs/2612.43188",
+    2026
   ]
 ]
