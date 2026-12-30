@@ -6,11 +6,11 @@
 >
 > Covers **detection, evaluation, and mitigation** of hallucinations, with multi-dimensional faceted filtering by model type, method type, and year, plus tags for modality and scenario.
 >
-> Taxonomy is auto-labeled from the **full arXiv abstract text** (1701/2268 papers), not just title keywords.
+> Taxonomy is auto-labeled from the **full arXiv abstract text** (1703/2270 papers), not just title keywords.
 
 <p align='center'>
-  <img src='https://img.shields.io/badge/Papers-2268-blue' />
-  <img src='https://img.shields.io/badge/Abstract--based-1701-9cf' />
+  <img src='https://img.shields.io/badge/Papers-2270-blue' />
+  <img src='https://img.shields.io/badge/Abstract--based-1703-9cf' />
   <img src='https://img.shields.io/badge/PRs-Welcome-brightgreen' />
   <img src='https://img.shields.io/static/v1?label=Last%20Update&message=2026-12&color=orange' />
 </p>
@@ -71,8 +71,8 @@ If you find this repository helpful for your research, we would appreciate citat
 
 <a id="sec-overview"></a>
 ## 📊 Data Overview
-- **Total papers**：`2268` (deduplicated)
-- **With paper link**：`2265` · **With abstract**：`1701` · **With code**：`1249` · **Published at venue**：`1013`
+- **Total papers**：`2270` (deduplicated)
+- **With paper link**：`2267` · **With abstract**：`1703` · **With code**：`1249` · **Published at venue**：`1013`
 - For papers published at a venue: time and link prioritize the official conference/journal info (DBLP), otherwise arXiv info is used.
 - **Year range**：2018 – 2027
 
@@ -81,7 +81,7 @@ If you find this repository helpful for your research, we would appreciate citat
 | Year | Count | Share |
 |------|------|------|
 | 2027 | 7 | `░░░░░░░░░░░░░░░░░░░░` 0.3%
-| 2026 | 1067 | `█████████░░░░░░░░░░░` 47.0%
+| 2026 | 1069 | `█████████░░░░░░░░░░░` 47.1%
 | 2025 | 769 | `███████░░░░░░░░░░░░░` 33.9%
 | 2024 | 375 | `███░░░░░░░░░░░░░░░░░` 16.5%
 | 2023 | 31 | `░░░░░░░░░░░░░░░░░░░░` 1.4%
@@ -96,16 +96,16 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | Model Type | Description | Count |
 |----------|------|------|
-| **VLM** | Vision-Language Model (LVLM; also covers works that call themselves MLLM but handle only image/video + text) | 882 |
+| **VLM** | Vision-Language Model (LVLM; also covers works that call themselves MLLM but handle only image/video + text) | 883 |
 | **MLLM(Omni)** | Omni / full-modal model (audio / speech / any-to-any) | 70 |
-| **LLM** | Pure text-based LLM | 1316 |
+| **LLM** | Pure text-based LLM | 1317 |
 
 
 ### Method Type
 
 | Method Type | Description | Count |
 |----------|------|------|
-| **Training-free** | Training-free (decoding intervention / attention calibration / representation guidance, etc.) | 1968 |
+| **Training-free** | Training-free (decoding intervention / attention calibration / representation guidance, etc.) | 1970 |
 | **Training-based** | Training-based (preference optimization / fine-tuning / RL, etc.) | 300 |
 
 
@@ -175,7 +175,7 @@ If you find this repository helpful for your research, we would appreciate citat
 | USENIX Security Symposium | 2 | `░░░░░░░░░░░░░░░░░░░░` 0.1%
 | TNNLS | 1 | `░░░░░░░░░░░░░░░░░░░░` 0.0%
 | Other | 233 | `██░░░░░░░░░░░░░░░░░░` 10.3%
-| arXiv (preprint) | 1225 | `███████████░░░░░░░░░` 54.0%
+| arXiv (preprint) | 1227 | `███████████░░░░░░░░░` 54.1%
 | Unlabeled | 12 | `░░░░░░░░░░░░░░░░░░░░` 0.5%
 
 <details>
@@ -353,10 +353,10 @@ If you find this repository helpful for your research, we would appreciate citat
 
 | CCF Rating | Count | Share |
 |----------|------|------|
-| CCF-A | 464 | `████░░░░░░░░░░░░░░░░` 20.5%
-| CCF-B | 244 | `██░░░░░░░░░░░░░░░░░░` 10.8%
+| CCF-A | 464 | `████░░░░░░░░░░░░░░░░` 20.4%
+| CCF-B | 244 | `██░░░░░░░░░░░░░░░░░░` 10.7%
 | CCF-C | 36 | `░░░░░░░░░░░░░░░░░░░░` 1.6%
-| Not in CCF | 1524 | `█████████████░░░░░░░` 67.2%
+| Not in CCF | 1526 | `█████████████░░░░░░░` 67.2%
 > 📋 `134` **Benchmark** papers and 📚 `36` **Survey** papers are listed separately (see sections below) and do not affect the method taxonomy.
 
 ---
@@ -383,7 +383,7 @@ Each paper is labeled along **3 dimensions** (model type / method type / year, a
 
 Hallucination research is moving fast. These directions are especially hot in 2025–2026 and well-covered by this atlas (paper counts are auto-computed from real tags):
 
-- **Agentic AI / Multi-Agent** — 147 papers tagged `Agent`.
+- **Agentic AI / Multi-Agent** — 149 papers tagged `Agent`.
 - **RAG / Faithfulness** — 185 papers tagged `RAG`.
 - **Reasoning Models** — 429 papers tagged `Reasoning`.
 - **Embodied / World Model** — 22 papers tagged `Embodied`.
@@ -587,7 +587,7 @@ Hallucination research is moving fast. These directions are especially hot in 20
 | Year | Papers | File |
 |---|---|---|
 | 2027 | 7 | [2027.md](papers/2027.md) |
-| 2026 | 1067 | [2026.md](papers/2026.md) |
+| 2026 | 1069 | [2026.md](papers/2026.md) |
 | 2025 | 769 | [2025.md](papers/2025.md) |
 | 2024 | 375 | [2024.md](papers/2024.md) |
 | 2023 | 31 | [2023.md](papers/2023.md) |
