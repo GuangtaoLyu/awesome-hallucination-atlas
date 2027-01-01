@@ -69,3 +69,9 @@
   authors: "Zhengxiang Wang, Owen Rambow"
   url: "https://arxiv.org/abs/2608.23978"
   year: 2026
+
+- title: "GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents"
+  authors: "Wang et al."
+  url: "https://arxiv.org/abs/2603.24329"
+  year: 2026
+  venue: "ACL 2026"
